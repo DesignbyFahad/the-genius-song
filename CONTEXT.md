@@ -38,3 +38,11 @@ Required next step: identify the active Pages deployment and complete authoritat
 The reviewed Wrangler syntax is `wrangler pages deploy <VERIFIED_ARTIFACT_DIRECTORY> --project-name <VERIFIED_PROJECT> --branch <PROJECT_PRODUCTION_BRANCH>`. That is a syntax reference, not a runnable approved release command. Passing `--branch main` selects Pages production when that is the project's production branch; it does not push Git main.
 
 After upload: record the deployment ID/time/source revision, verify actual served HTML/canonicals/redirects/headers and update this context before the next backup. Never report source-only tests as production verification.
+
+## 2026-11-30 — Actual Pages source identified
+
+- Owner's Cloudflare screenshot confirms account `d6245c9ec7e30ac1d307ab88b80230e8`, Pages project `the-genius-song`, Pages hostname `the-genius-song-7va.pages.dev`, and linked Git repository **`affiliate-auto/the-genius-song`**. This differs from the originally requested `DesignbyFahad/the-genius-song`.
+- Read-only GitHub inspection confirms the linked repository exists, its default branch is `main`, and its latest commit is `2862493ad0f5463e51b6c73bd76d520c3588789e` (freshness-signal fix, matching the screenshot's commit subject).
+- That repository already contains `about.html`, `disclaimer.html`, `privacy-policy.html`, `feed.xml`, `og-image.png` and `functions/`. Its contents must be inspected and reconciled before production release. Default branch alone is not proof of the Pages production-branch setting.
+- No changes were made to the linked repository. No token was read, no Pages project was created and no deployment was run. Owner confirmation to move implementation to the actual linked repository is the next step; the original task named a different repository explicitly.
+- The earlier statement that the target repo has no legal pages remains correct for `DesignbyFahad/the-genius-song`, not for the newly identified production-linked repo. Do not deploy the original checkout or claim the original branch is already production-ready.
