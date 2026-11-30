@@ -1,39 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://the-genius-song-usa.com/</loc>
+    <loc>https://thegeniussong-usa.cc/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://the-genius-song-usa.com/es/</loc>
+    <loc>https://thegeniussong-usa.cc/es/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://the-genius-song-usa.com/pt/</loc>
+    <loc>https://thegeniussong-usa.cc/pt/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://the-genius-song-usa.com/fr/</loc>
+    <loc>https://thegeniussong-usa.cc/fr/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://the-genius-song-usa.com/de/</loc>
+    <loc>https://thegeniussong-usa.cc/de/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://the-genius-song-usa.com/hi/</loc>
+    <loc>https://thegeniussong-usa.cc/hi/</loc>
     <lastmod>2026-07-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://thegeniussong-usa.cc/about</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://thegeniussong-usa.cc/disclaimer</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://thegeniussong-usa.cc/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
