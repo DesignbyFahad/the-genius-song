@@ -132,7 +132,7 @@ HTML errors: 0
 Warnings: 3
 ```
 
-Remaining warnings: Spanish, French and Hindi documents appear predominantly English despite their language attributes. Existing translated headings and page-language identity were preserved; fully translating the body would violate this task's no-substance-change boundary. No validator errors were suppressed. Initially the validator reported 30 existing errors (duplicate FAQ id attributes and generic divs with ARIA labels); these are repaired structurally.
+The output above is the first clean full run. Nu's heuristic language detection varied across repeated identical runs: three warnings initially, two on the pre-commit run, and one (Hindi) on the following run. All runs had zero HTML errors. Spanish, French and Hindi were the documents flagged as predominantly English. Existing translated headings and page-language identity were preserved; fully translating the body would violate this task's no-substance-change boundary. No validator errors were suppressed. Initially the validator reported 30 existing errors (duplicate FAQ id attributes and generic divs with ARIA labels); these are repaired structurally.
 
 JSON-LD parses as JSON on every page; this is not a Google rich-results eligibility or factual-accuracy certification. New legal markup is only AboutPage/WebPage. Existing product review/rating/medical assertions and the affiliate destination in existing Offer objects were not altered or independently endorsed.
 
